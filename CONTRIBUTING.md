@@ -8,4 +8,4 @@ For a code change, describe the user-visible behavior and add a regression test 
 
 ## Continuous integration
 
-To enable GitHub Actions, move [the checks template](docs/checks.yml) to `.github/workflows/checks.yml` and push with workflow permissions. It builds the frontend and runs the backend tests except the network-dependent speech demo.
+The [Checks workflow](.github/workflows/checks.yml) builds the frontend and runs backend tests on pushes and pull requests. Run the network-dependent speech demo test locally before submitting changes to demo audio.
